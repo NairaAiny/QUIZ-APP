@@ -1,0 +1,12 @@
+   body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 1rem; } 
+     h1 { text-align: center; } 
+     #question { font-size: 1.2rem; margin: 1rem 0; } 
+     #options { display: flex; flex-direction: column; gap: 0.5rem; } 
+     .option { padding: 0.5rem; background: #f0f0f0; border: 1px solid #ddd; cursor: pointer; } 
+     .option:hover { background: #e0e0e0; } 
+     .correct { background: #28a745; color: white; } 
+     .incorrect { background: #dc3545; color: white; } 
+     #feedback { margin: 1rem 0; text-align: center; } 
+     #next-btn { padding: 0.5rem 1rem; background: #007bff; color: white; border: none; } 
+     #next-btn:hover { opacity: 0.8; } 
+     .hidden { display: none; } 
